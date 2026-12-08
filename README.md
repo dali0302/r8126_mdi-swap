@@ -97,3 +97,8 @@ MDI swap patch revision. They are versioned independently.
 | --- | --- |
 | RTL8126 | Supported by this patch |
 | RTL8126-VB | Supported by this patch |
+
+## Contact
+
+If you have any questions, you can contact me at 418478360@qq.com. If it is something
+within my ability, I will do my best to help.
