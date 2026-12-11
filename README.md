@@ -50,9 +50,9 @@ CONFIG_MDI_SWAP_BY_DRIVER := n
 
 ```bash
 tar xjf r8126-10.018.00.v1.0.1207.mdiswap.tar.bz2
-cd r8126-10.018.00
-<CONFIRM: build command, e.g. make / ./autogen.sh && ./configure && make>
-<CONFIRM: install command, e.g. sudo make install>
+cd r8126-10.018.00/src
+make modules
+sudo insmod r8126.ko
 ```
 
 ### Option B — Apply the patch to your own tree
