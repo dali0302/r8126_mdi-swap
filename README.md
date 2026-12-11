@@ -6,7 +6,7 @@ systems whose hardware traces are wired with MDI swap but whose eFuse cannot be
 reprogrammed.
 
 Base driver: **Realtek r8126 v10.018.00**
-Patch version: **v1.0.1207**
+Patch version: **v1.0.1211**
 
 ## Why This Patch
 
@@ -18,11 +18,11 @@ required.
 
 ## Repository Layout
 
-1. `10.018.00-to-v1.0.1207.mdiswap.patch`
+1. `10.018.00-to-v1.0.1211.mdiswap.patch`
 
    An MDI swap patch generated against the official Realtek r8126 v10.018.00 driver.
 
-2. `r8126-10.018.00.v1.0.1207.mdiswap.tar.bz2`
+2. `r8126-10.018.00.v1.0.1211.mdiswap.tar.bz2`
 
    For convenience, the MDI swap patch has been merged into the v10.018.00 driver and
    repackaged into this driver archive.
@@ -49,7 +49,7 @@ CONFIG_MDI_SWAP_BY_DRIVER := n
 ### Option A — Use the pre-merged driver source
 
 ```bash
-tar xjf r8126-10.018.00.v1.0.1207.mdiswap.tar.bz2
+tar xjf r8126-10.018.00.v1.0.1211.mdiswap.tar.bz2
 cd r8126-10.018.00/src
 make modules
 sudo insmod r8126.ko
@@ -59,7 +59,7 @@ sudo insmod r8126.ko
 
 ```bash
 cd <your-r8126-10.018.00-source-dir>
-patch -p1 < 10.018.00-to-v1.0.1207.mdiswap.patch
+patch -p1 < 10.018.00-to-v1.0.1211.mdiswap.patch
 ```
 
 Then build and install following the normal procedure of your kernel/driver build flow.
@@ -85,10 +85,10 @@ boot. A warm reboot may not be sufficient.
 | Field | Value |
 | --- | --- |
 | Base driver | Realtek r8126 v10.018.00 (official) |
-| Patch version | v1.0.1207 |
-| Archive | `r8126-10.018.00.v1.0.1207.mdiswap.tar.bz2` |
+| Patch version | v1.0.1211 |
+| Archive | `r8126-10.018.00.v1.0.1211.mdiswap.tar.bz2` |
 
-The `10.018.00` number refers to the Realtek driver version; `1.0.1207` refers to this
+The `10.018.00` number refers to the Realtek driver version; `1.0.1211` refers to this
 MDI swap patch revision. They are versioned independently.
 
 ## Supported Hardware
